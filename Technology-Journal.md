@@ -2,7 +2,7 @@ This page is intended to be an assembly of pages relating to Roblox development 
 material. Anyone is free to add any pages they found helpful; the more information we
 place here, the better a time newcomers will have getting adjusted to Roblox.
 
-How to Get the Part Selected
+How to Get the Part Selected <br>
     This developer forum post provides examples of how to use the get and set functions.
     Links to documentation to the Selection service is provided alongside documentation
     for both the Get and Set functions.
