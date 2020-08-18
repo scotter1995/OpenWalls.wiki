@@ -15,6 +15,30 @@ How to Think about CFrames by AxisAngle<br>
     Vector3s.
     https://devforum.roblox.com/t/how-to-think-about-cframes/11743
 
+Understanding CFrames
+    This additional CFrame-focused developer forum post provides additional information
+    on how to work with CFrames, including relative position and rotation, making them
+    face a specified surface, and finding a point between points. Each of these "CFrame
+    basics" (and more) come with at least a snippet of code and an illustration of the
+    described action.
+    https://developer.roblox.com/en-us/articles/Understanding-CFrame#relative-position
+
+CFrame Math Operations
+    This guide on CFrames pertains to mathematical operations one can perform on
+    CFrames, including multiplying a CFrame by another CFrame, multiplying a CFrame by
+    a Vector3, and adding/subtracting a Vector3 from a CFrame. Also included in
+    this guide are descriptions of several CFrame methods accompanied by visuals and
+    sample code. It is highly recommended to read the prior two CFrame-related pages as
+    the prior two lay the groundwork this article builds off.
+    https://developer.roblox.com/en-us/articles/CFrame-Math-Operations
+
+Linear Interpretation
+    This guide on Linear Interpolation (usually called lerping) details the concept of
+    linear interpolation mathematically (with a graph and an equation). After
+    explaining the theory behind it, the page then proceeds to demonstrate how to use
+    linear interpolation in Lua using Roblox's libraries.
+    https://devforum.roblox.com/t/linear-interpolation-post-approval/302097
+
 Remote Functions and Events<br>
     This developer forum post goes into extensive detail about the differences between
     remote events and functions while elaborating on the different ways to send
