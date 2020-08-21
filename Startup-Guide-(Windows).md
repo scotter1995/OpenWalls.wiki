@@ -16,9 +16,9 @@ This page is intended to be a guide on how to set up OpenWalls for use on Roblox
     This will open a Windows Explorer window where the game's plugins are stored.
 9. Open another Windows Explorer window and navigate to the directory in which OpenWalls
     is locally stored. Click on this to view the available scripts.
-10. With both folders open in different windows, copy the part selection print (working
-    version) from the OpenWalls folder into the Plugins folder. You may copy whatever 
-    other scripts you want, but this specific script is the OpenWalls 
+10. With both folders open in different windows, copy the OpenWalls_1.0 script from the
+    OpenWalls folder into the Plugins folder. You may copy whatever other scripts you
+    want, but this specific script contains the current OpenWalls version.
 11. (Optional) On the left side of the Windows Explorer menu, you will
     notice a "Quick access" entry with a blue star next to it. While in the Plugins
     folder, right-click "Quick access" and click "Pin current folder to Quick access."
