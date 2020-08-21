@@ -1,0 +1,13 @@
+This page is intended to be a guide on how to use the OpenWalls plug-in within Roblox Studio. Currently, OpenWalls works on cube and rectangular prism parts.  As more features get added, such as compatibility with more block types, this guide will be updated to reflect such changes. Before reading this guide, please make sure to read the startup guide so you have the script(s) themselves installed.
+
+1. To get started, open Roblox Studio, then either open up your world or create a new world. Keep in mind that if you create a new world, you will want to reimport the part selection print (working version) script from the plugin folder; steps 12-14 in the startup guide detail this.
+2. Next, we're going to place this program in the "PLUGINS" ribbon. This makes it so you can use the script without selecting play or run. Right-click the part selection print (working version) script, then select "Save as Local Plugin." Click save, and if the program asks if you want to replace a preexisting version, click "yes."
+3. In the "PLUGINS" ribbon, you should now see a new plugin show up called "ResizeApply_0_10". To start the script, click just above the text.
+4. You should now see an interface titled "OpenWalls" with two buttons - SelectMesh and ApplyMesh - and a label titled ImgName. Here's a brief explanation for each button:
+    * SelectMesh is used for choosing a mesh you'd like to apply to a block. To use it, click the button, then click a mesh you'd like to use. This mesh's image will then be loaded into the empty rectangle to the left of the button; its TextureID will also be loaded into the aforementioned ImgName label.
+    * ApplyMesh is used for applying the mesh you chose with SelectMesh. To use it, click the button, then click a face of a block you'd like to apply the mesh to. If no mesh is selected, a default mesh is used (a gray checkerboard).
+5. To avoid accidentally selecting or applying a mesh, you can click each respective button while it's active. This deactivates it.
+
+Two notes to keep in mind with this initial version:
+* If you click elsewhere from the OpenWalls UI (for example, clicking on a part to view its properties), you will lose focus on the plugin, meaning you cannot use it. To resolve this, you will want to click the plugin in the "PLUGINS" ribbon twice. Closing and reopening it in this manner places the focus back on it, meaning you can use it again.
+* One bug discovered so far is if you select a mesh that goes on multiple faces, chances are the interface is going to bug out, leaving your camera at an awkward angle. If this happens, in the upper-right corner, click redo twice, then click undo twice. This should undo applying the mesh, which will undo the awkward camera angle.
