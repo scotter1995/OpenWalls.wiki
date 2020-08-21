@@ -1,5 +1,5 @@
 This page is intended to be an assembly of pages relating to Roblox development tutorial
-material. Anyone is free to add any pages they found helpful; the more information we
+material. Pages/guides we found that helped us are present here; the more information we
 place here, the better a time newcomers will have getting adjusted to Roblox.
 
 How to Get the Part Selected<br>
